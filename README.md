@@ -20,3 +20,7 @@ The Instruction creates a PDA with based on the NFT mint and tracks the date of 
 To track royalties on the client you can use the generated SDK. If you want to track a more general state of royalties paid/not paid of NFTs you need to check each NFT for it's latest secondary market sale and check that the correct amount of royalties have been paid. We're currently using Helius APIs to enable that.
 
 We also plan to release a dedicated API soon which other projects can use to build upon our solution and incentivize royalties in all kinds of their own ecosystems. Stay tuned for updates on our [Twitter](https://twitter.com/renaissance_xyz)
+
+## License
+
+The [MIT License](LICENSE) applies to project contributions covered by the repository-level license. The packages in `sdk/`, `clients/js/repay-royalties/`, and `clients/js/royalty-redemptions/` are separately licensed under ISC as declared in their package manifests.
